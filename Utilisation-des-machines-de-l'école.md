@@ -4,7 +4,13 @@ Machines GPU setup (sous /data/dfitton) : gpu4 et gpu5. Pour s'y connecter:
 Machines CPU setup (sous /data/dfitton) : lamedell15. Pour s'y connecter:
 `ssh dfitton-21@lamedell15.enst.fr`
 
-Pour setup, j'ai installé miniconda puis fait tourner le ichier setup.py du github en utilisant ces commandes:
+Pour setup, j'ai installé miniconda :
+`curl https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -o Miniconda3-latest-Linux-x86_64.sh`
+,
+`bash Miniconda3-latest-Linux-x86_64.sh`
+
+
+puis fait tourner le ichier setup.py du github en utilisant ces commandes:
 `python setup.py build `
 `npython setup.py install`
 
