@@ -3,3 +3,11 @@ Machines GPU setup (sous /data/dfitton) : gpu4 et gpu5. Pour s'y connecter:
 
 Machines CPU setup (sous /data/dfitton) : lamedell15. Pour s'y connecter:
 `ssh dfitton-21@lamedell15.enst.fr`
+
+Pour setup, j'ai installé miniconda puis fait tourner le ichier setup.py du github en utilisant ces commandes:
+`python setup.py build
+python setup.py install`
+
+Pour checker l'utilisation GPU des machines: `nvidia-smi`. 
+Pour checker l'utilisation CPU et mémoire des machines: `htop`. 
+N'utiliser que les machines qui sont à moins de 50% d'utilisation. Ne pas utiliser plus d'un tiers de la RAM et du CPU.
