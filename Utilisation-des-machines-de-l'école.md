@@ -5,8 +5,7 @@ Machines CPU setup (sous /data/dfitton) : lamedell15. Pour s'y connecter:
 `ssh dfitton-21@lamedell15.enst.fr`
 
 Pour setup, j'ai installé miniconda puis fait tourner le ichier setup.py du github en utilisant ces commandes:
-`python setup.py build
-python setup.py install`
+`python setup.py build\npython setup.py install`
 
 Pour checker l'utilisation GPU des machines: `nvidia-smi`. 
 Pour checker l'utilisation CPU et mémoire des machines: `htop`. 
