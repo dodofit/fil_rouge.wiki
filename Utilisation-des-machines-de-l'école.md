@@ -10,7 +10,7 @@ Pour setup, j'ai installé miniconda :
 `bash Miniconda3-latest-Linux-x86_64.sh`
 
 Puis, si conda ne fonctionne pas:
-`export PATH=/path/to/anaconda3/bin:$PATH`
+`eval "$(/data/dfitton-21/miniconda3/bin/conda shell.bash hook)"`
 
 
 puis fait tourner le ichier setup.py du github en utilisant ces commandes:
