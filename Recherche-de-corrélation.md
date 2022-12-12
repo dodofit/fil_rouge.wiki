@@ -6,6 +6,7 @@ Une première partie consistera à prouver la corrélation des features utilisé
 
 La seconde partie sera sur la recherche de nouveaux features pour améliorer la performance du modèle.
 
-\part*{Preuve de la corrélation des features existants}
+1. Preuve de la corrélation des features existants 
 
-\part*{Recherche de nouveaux features}
+2. Recherche de nouveaux features
+
