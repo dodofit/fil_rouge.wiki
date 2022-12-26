@@ -21,6 +21,5 @@ démo modèle sur machines de l'école
 
 - tester de nouveaux modèles : neural-prophet …
 
-- Voir si on peut ajouter des lignes à un fit pout df_train (pour ne pas avoir à refaire un fit sur la totalité des données à chaque prédiction):
-       Utiliser un modèle de machine learning existant et le feeder avec des nouivelles data
+- Voir si on peut ajouter des lignes à un fit pout df_train (pour ne pas avoir à refaire un fit sur la totalité des données à chaque prédiction), Utiliser un modèle de machine learning existant et le feeder avec des nouivelles data
 
