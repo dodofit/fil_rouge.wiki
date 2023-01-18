@@ -21,3 +21,10 @@ démo modèle sur machines de l'école
 
 - tester de nouveaux modèles : neural-prophet …
 
+**18/01/2023**
+Sokhna, Mohamed et Dorian
+
+output nécessaires : 
+- Questions pour Thomas
+- Décider comment 
+
