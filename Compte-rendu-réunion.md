@@ -28,3 +28,15 @@ output nécessaires :
 - Questions pour Thomas
 - Décider comment 
 
+**19/01/23**
+Thomas, Robin, Mathieu ,Sokhna, Mohamed, Dorian
+
+Montrer les autres métriques
+Faire tourner les modèles sur les données belgique
+regarder ecart type en + des moyennes et des métriques 
+
+Ne passer que de l'UTC dans les modèles (mais quand même prendre données depuis timezone local)
+tout passer en UTC
+
+Montrer la comparaison entre données papier et données réelles.
+
