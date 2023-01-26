@@ -43,9 +43,9 @@ Montrer la comparaison entre données papier et données réelles.
 **26/01**
 à discuter : Objectif du projet, 
 
-Envoyer email pour demander données manquantes à RTE.
-Ecrire au publieur du github pour demander comment les données ont été générées.
-Faire tourner les modèles sur les données récentes et non récentes non décalées 
-step 4 chercher modèles plus avancées, challenger les forecast qu'il s'achètent
-checker site EDF pour les annonces de maintenances (https://www.edf.fr/en/the-edf-group/who-we-are/activities/optimisation-and-trading/list-of-outages-and-messages/list-of-outages)
-refaire le df pour les données fournisseur
+-Envoyer email pour demander données manquantes à RTE.
+-Ecrire au publieur du github pour demander comment les données ont été générées.
+-Faire tourner les modèles sur les données récentes et non récentes non décalées 
+-step 4 chercher modèles plus avancées, challenger les forecast qu'il s'achètent
+-checker site EDF pour les annonces de maintenances (https://www.edf.fr/en/the-edf-group/who-we-are/activities/optimisation-and-trading/list-of-outages-and-messages/list-of-outages)
+-refaire le df pour les données fournisseur
