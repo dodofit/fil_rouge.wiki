@@ -40,3 +40,10 @@ tout passer en UTC
 
 Montrer la comparaison entre données papier et données réelles.
 
+**26/01**
+à discuter : Objectif du projet, 
+
+Envoyer email pour demander données manquantes à RTE.
+Ecrire au publieur du github pour demander comment les données ont été générées.
+Faire tourner les modèles sur les données récentes et non récentes non décalées 
+step 4 chercher modèles plus avancées, challenger les forecast qu'il s'achètent
