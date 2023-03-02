@@ -49,3 +49,10 @@ Montrer la comparaison entre données papier et données réelles.
 -step 4 chercher modèles plus avancées, challenger les forecast qu'il s'achètent
 -checker site EDF pour les annonces de maintenances (https://www.edf.fr/en/the-edf-group/who-we-are/activities/optimisation-and-trading/list-of-outages-and-messages/list-of-outages)
 -refaire le df pour les données fournisseur
+
+**02/03**
+#hyp gaussianité faussée quand bcp de bruit, c'est pourquoi from 10-21 on a de moins bons résultats ?
+#investiguer saut, pk erreur reste mauvaise après le saut alors qu'elle était meilleure avant ?
+#tracer monotone erreur ==> propriété des erreurs
+# err publi ancienne données, comparaison ==> fait
+# mettre les graphs dans le wiki
