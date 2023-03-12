@@ -8,4 +8,6 @@ Voir si on peut ajouter des lignes à un fit pout df_train (pour ne pas avoir à
 12/03/2023 : 
 - Avoir une approche économique ? quel gain est à prévoir pour une amélioration de l'erreur de 0.1% ? Pour quelle baseload (En W)?
 - Ajouter une étape "mise en production du modèle" pour la livraison 
+- Ajouter un interval de confiance aux prédicttions
+- 
 
