@@ -4,3 +4,8 @@ On obtient les prédictions du prix de l'electricité pour les 24h de chaque jou
 Voir si on peut ajouter des lignes à un fit pout df_train (pour ne pas avoir à refaire un fit sur la totalité des données à chaque prédiction): Utiliser un modèle de machine learning existant et le feeder avec des nouivelles data
 
 06/01/23 !!!! Faire un ETL qui récupère les données nécessaires et les mettre à jour 
+
+12/03/2023 : 
+- Avoir une approche économique ? quel gain est à prévoir pour une amélioration de l'erreur de 0.1% ? Pour quelle baseload (En W)?
+- Ajouter une étape "mise en production du modèle" pour la livraison 
+
