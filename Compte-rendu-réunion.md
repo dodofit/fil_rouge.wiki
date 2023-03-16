@@ -51,13 +51,13 @@ Montrer la comparaison entre données papier et données réelles.
 -refaire le df pour les données fournisseur
 
 **02/03**
-#hyp gaussianité faussée quand bcp de bruit, c'est pourquoi from 10-21 on a de moins bons résultats ?
-#investiguer saut, pk erreur reste mauvaise après le saut alors qu'elle était meilleure avant ?
-#tracer monotone erreur ==> propriété des erreurs
-# err publi ancienne données, comparaison ==> fait
-# mettre les graphs dans le wiki
+hyp gaussianité faussée quand bcp de bruit, c'est pourquoi from 10-21 on a de moins bons résultats ?
+investiguer saut, pk erreur reste mauvaise après le saut alors qu'elle était meilleure avant ?
+tracer monotone erreur ==> propriété des erreurs
+err publi ancienne données, comparaison ==> fait
+mettre les graphs dans le wiki
 
-# Pour la prochaine fois : 
+Pour la prochaine fois : 
 - investigation du saut dans les graphes MAE et MAPE;
 - Moyenne de la variabilité des modèles ? : classer les erreurs des modèles et tracer les courbes -> pptés des erreurs faites par les modèles
 niveau d’erreurs des modèles par rapport à la publication (au moins sur 2021)
