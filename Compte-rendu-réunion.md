@@ -66,7 +66,7 @@ Après:
 - nouveaux modèles
 - nouveaux features
 
-*13/04**
+**13/04**
 
 Transformers : 
 - Fast AI : TSAI, 
