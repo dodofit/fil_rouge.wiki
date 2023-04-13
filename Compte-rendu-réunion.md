@@ -65,3 +65,21 @@ Pour la prochaine fois :
 Après:
 - nouveaux modèles
 - nouveaux features
+
+*13/04**
+
+Transformers : 
+- Fast AI : TSAI, 
+- Hugging face : Time Series Transformers, 
+- contrôler le nombre de paramètres entrainables (ordre de grandeur 10000 maximum), 
+- y a t'il assez de données pour utiliser transformers?
+- Possibilité de créer un modèle pour prédire une journée puis charger ce modèle le lendemain et finetuner avec les données de la journée passée
+- A quel point le modèle doit-il être "frais" pour avoir de bons résultats ? faut-il le refaire tourner tous les jours, semaines, mois ??
+
+Features : 
+- Prendre en compte les commodités (prix gaz, charbon, Co2) pour prendre en compte la situation structurelle à un moment donné (au lieu de prendre des valeurs binaires)
+- Peut-être ne pas prendre les données trop vieilles (2017) pour l'entrainement 
+
+Comparaison des prédictions : 
+- Réexpliquer les erreurs sur les graphiques (y a t-il une moyenne mobile ?)
+- Enlever l'imputation de donneés
