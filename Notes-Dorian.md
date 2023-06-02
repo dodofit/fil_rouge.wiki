@@ -11,3 +11,7 @@ Voir si on peut ajouter des lignes à un fit pout df_train (pour ne pas avoir à
 - Ajouter un interval de confiance aux prédicttions
 - 
 
+02/06/2023:
+- indiquer un intervalle de confiance pour nos prédictions.
+- Regarder si les prédictions sont meilleures la journée (lorsqu'il y a du soleil) / lorsqu'il y a du vent
+
